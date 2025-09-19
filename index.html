@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chat Bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="chat-container"></div>
+
+  <div class="prompt-area">
+    <input type="text" id="prompt" placeholder="Message...">
+    <input type="file" id="fileInput" hidden>
+    <button id="uploadBtn"><img src="img.svg" alt="Upload">
+    <inputtype="file" accept="images/*" hidden></button>
+    <button id="submitBtn"><img src="submit.svg" alt="Send"></button>
+  </div>
+
+  <script>
+    document.getElementById("uploadBtn").addEventListener("click", () => {
+      document.getElementById("fileInput").click();
+    });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
